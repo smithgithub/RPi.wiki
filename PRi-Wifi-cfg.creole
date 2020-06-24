@@ -1,6 +1,4 @@
 
-
-
 ubuntu@ubuntu:/etc/netplan$ cat 50-cloud-init.yaml
 # This file is generated from information provided by the datasource.  Changes
 # to it will not persist across an instance reboot.  To disable cloud-init's
