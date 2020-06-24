@@ -21,6 +21,7 @@ network:
 
 
 ubuntu@ubuntu:~$ sudo netplan try
+
 ubuntu@ubuntu:~$ sudo netplan apply
 
 
