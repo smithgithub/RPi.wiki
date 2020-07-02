@@ -27,11 +27,11 @@ KeyboardInterrupt
 解决方案：
 
 #获取要增加的2G的SWAP文件块
-dd if=/dev/zero of=/swapfile bs=1k count=2048000
+dd if=/dev/zero of=~/swapfile bs=1k count=2048000
 #创建SWAP文件
-mkswap /swapfile 
+mkswap ~/swapfile 
 #激活SWAP文件
-swapon /swapfile   
+swapon ~/swapfile   
 #查看SWAP信息是否正确
 swapon -s  
 #添加到fstab文件中让系统引导时自动启动
